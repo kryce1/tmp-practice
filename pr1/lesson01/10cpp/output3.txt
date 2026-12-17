@@ -1,0 +1,2 @@
+left_sum=0
+right_sum=0
